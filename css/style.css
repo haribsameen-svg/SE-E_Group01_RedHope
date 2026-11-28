@@ -81,10 +81,19 @@ h1, h2, h3, h4, h5, h6,
 .site-navbar .nav-link {
   font-weight: 700;
   color: var(--rh-dark);
+<<<<<<< HEAD
+=======
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.375rem;
+  transition: color 0.2s ease, background-color 0.2s ease;
+>>>>>>> 2fe711562d87f61fc39a951fea629b56fa874edd
   padding: 0.5rem 0.7rem;
   border-radius: 0.375rem;
   white-space: nowrap;
+<<<<<<< HEAD
   transition: color 0.2s ease, background-color 0.2s ease;
+=======
+>>>>>>> 2fe711562d87f61fc39a951fea629b56fa874edd
 }
 
 .site-navbar .nav-link:hover,
@@ -134,6 +143,7 @@ h1, h2, h3, h4, h5, h6,
   background-color: var(--rh-red);
   border-color: var(--rh-red);
   color: #FFFFFF;
+<<<<<<< HEAD
   font-weight: 700;
   transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
 }
@@ -158,6 +168,8 @@ h1, h2, h3, h4, h5, h6,
   color: #FFFFFF;
 }
 
+=======
+>>>>>>> 2fe711562d87f61fc39a951fea629b56fa874edd
 /* Directory Section Tabs (shared under banner on Donors, Blood Banks, Hospitals) */
 .directory-tabs {
   background-color: var(--white);
@@ -194,6 +206,36 @@ h1, h2, h3, h4, h5, h6,
   font-weight: 700;
 }
 
+<<<<<<< HEAD
+=======
+.btn-red:hover,
+.btn-red:focus-visible {
+  background-color: var(--rh-red-dark);
+  border-color: var(--rh-red-dark);
+  color: #FFFFFF;
+}
+
+.btn-outline-red {
+  color: var(--rh-red);
+  border-color: var(--rh-red);
+  font-weight: 700;
+}
+
+.btn-outline-red:hover,
+.btn-outline-red:focus-visible {
+  background-color: var(--rh-red);
+  border-color: var(--rh-red);
+  color: #FFFFFF;
+}
+
+/* Accessible Focus Ring */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgba(229, 57, 53, 0.45);
+  outline-offset: 2px;
+>>>>>>> 2fe711562d87f61fc39a951fea629b56fa874edd
 /* Donor, Blood Bank & Hospital Cards */
 .donor-card,
 .bank-card,
@@ -346,6 +388,7 @@ h1, h2, h3, h4, h5, h6,
   font-family: "Rajdhani", sans-serif;
   font-size: 1.1rem;
   font-weight: 700;
+<<<<<<< HEAD
 }
 
 /* Accessible Focus Ring */
@@ -355,6 +398,10 @@ input:focus-visible,
 select:focus-visible {
   outline: 3px solid rgba(229, 57, 53, 0.45);
   outline-offset: 2px;
+=======
+  min-width: 3rem;
+  text-align: center;
+>>>>>>> 2fe711562d87f61fc39a951fea629b56fa874edd
 }
 
 /* Shared Footer */
