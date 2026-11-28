@@ -21,6 +21,7 @@
       crossorigin="anonymous"
     />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/home.css" />
   </head>
   <body class="d-flex flex-column min-vh-100">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -71,16 +72,19 @@
                 <a class="nav-link active" aria-current="page" href="index.html">Home</a>
               </li>
               <li class="nav-item">
+                <a class="nav-link" href="pages/about.html">About Us</a>
+              </li>
+              <li class="nav-item">
                 <a class="nav-link" href="pages/donate.html">Donate</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="pages/find-donor.html">Find Blood</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="pages/requests.html">Requests</a>
+                <a class="nav-link" href="pages/request-blood.html">Requests</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="pages/camps.html">Camps &amp; Events</a>
+                <a class="nav-link" href="pages/events.html">Camps &amp; Events</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="pages/volunteer.html">Volunteer</a>
@@ -195,6 +199,11 @@
               </article>
             </div>
           </div>
+
+          <div class="d-flex flex-wrap justify-content-center gap-3 mt-4 pt-2">
+            <a href="pages/about.html" class="btn btn-red px-4 py-2">About Us</a>
+            <a href="pages/contact.html" class="btn btn-outline-red px-4 py-2">Contact Us</a>
+          </div>
         </div>
       </section>
 
@@ -211,6 +220,13 @@
                 donation readiness.
               </p>
             </div>
+
+            <div
+              id="savedEligibilityBanner"
+              class="alert d-none mb-4"
+              role="region"
+              aria-label="Last Saved Eligibility Check"
+            ></div>
 
             <form id="eligibilityForm" class="row g-3 align-items-end" novalidate>
               <div class="col-12 col-md-3">
@@ -310,10 +326,11 @@
             <h5 class="mb-3">Quick Links</h5>
             <ul class="list-unstyled d-flex flex-column gap-1 mb-0">
               <li><a href="index.html">Home</a></li>
+              <li><a href="pages/about.html">About Us</a></li>
               <li><a href="pages/donate.html">Donate</a></li>
               <li><a href="pages/find-donor.html">Find Blood</a></li>
-              <li><a href="pages/requests.html">Requests</a></li>
-              <li><a href="pages/camps.html">Camps &amp; Events</a></li>
+              <li><a href="pages/request-blood.html">Requests</a></li>
+              <li><a href="pages/events.html">Camps &amp; Events</a></li>
               <li><a href="pages/volunteer.html">Volunteer</a></li>
               <li><a href="pages/learn.html">Learn</a></li>
               <li><a href="pages/stories.html">Stories</a></li>

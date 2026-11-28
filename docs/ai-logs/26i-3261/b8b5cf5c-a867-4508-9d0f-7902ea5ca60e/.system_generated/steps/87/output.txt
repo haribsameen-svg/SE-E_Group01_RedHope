@@ -1,0 +1,25 @@
+Created At: 2026-11-27T21:57:11+05:00
+Completed At: 2026-11-27T21:57:18+05:00
+Command exited with code 1.
+
+Command output:
+Checked 12 HTML files.
+about.html
+camps.html
+contact.html
+donate-blood.html
+donate.html
+find-donor.html
+learn.html
+request-blood.html
+requests.html
+stories.html
+volunteer.html
+ERROR: pages\about.html missing Rajdhani/Lato fonts
+ERROR: pages\about.html missing top-strip/contact info
+ERROR: pages\contact.html missing Rajdhani/Lato fonts
+ERROR: pages\contact.html missing top-strip/contact info
+ERROR: pages\donate-blood.html missing Rajdhani/Lato fonts
+ERROR: pages\donate-blood.html missing top-strip/contact info
+ERROR: pages\request-blood.html missing Rajdhani/Lato fonts
+ERROR: pages\request-blood.html missing top-strip/contact info
