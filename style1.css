@@ -83,6 +83,30 @@ h6,
   transform: translateY(1px);
 }
 
+/* Outline Vibrant Red Button (.btn-outline-red) */
+.btn-outline-red {
+  background-color: transparent;
+  border: 1px solid var(--rh-red);
+  color: var(--rh-red);
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transition: background-color var(--rh-transition), border-color var(--rh-transition),
+    color var(--rh-transition), transform var(--rh-transition);
+}
+
+.btn-outline-red:hover,
+.btn-outline-red:focus {
+  background-color: var(--rh-red);
+  border-color: var(--rh-red);
+  color: #ffffff;
+}
+
+.btn-outline-red:active {
+  transform: translateY(1px);
+}
+
 /* Shared Top Strip */
 .top-strip {
   background-color: #b71c1c;
@@ -144,8 +168,9 @@ h6,
 }
 
 .site-navbar .nav-link.active {
-  color: #ffffff;
-  background-color: var(--rh-red);
+  color: #e53935;
+  background-color: transparent;
+  font-weight: 700;
 }
 
 /* Homepage Hero Banner */
@@ -259,10 +284,37 @@ h6,
 
 /* Subpage Banner & Donor Directory Cards */
 .page-banner {
-  background: linear-gradient(135deg, var(--rh-black) 0%, #240808 65%, var(--rh-crimson-deep) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--rh-crimson-deep) 0%,
+    var(--rh-red-hover) 52%,
+    var(--rh-red) 100%
+  );
   color: #ffffff;
   padding: 2.75rem 0;
-  border-bottom: 4px solid var(--rh-red);
+  border-bottom: 4px solid #6b0000;
+}
+
+.page-banner .breadcrumb {
+  --bs-breadcrumb-divider-color: rgba(255, 255, 255, 0.78);
+  font-size: 0.92rem;
+}
+
+.page-banner .breadcrumb-item a {
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.page-banner .breadcrumb-item a:hover,
+.page-banner .breadcrumb-item a:focus {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.page-banner .breadcrumb-item.active {
+  color: #ffffff;
+  font-weight: 700;
 }
 
 .donor-card {

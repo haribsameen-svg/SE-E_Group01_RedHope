@@ -1,9 +1,150 @@
 /**
  * Red Hope — About Us Page Interactivity (Pure Vanilla JavaScript)
- * Handles smooth expand/collapse behavior for the FAQ accordion (#aboutFaqAccordion).
+ * Renders Impact statistics and FAQ items from JS arrays, and handles smooth
+ * expand/collapse behavior for the FAQ accordion (#aboutFaqAccordion).
  */
 (function () {
   "use strict";
+
+  const IMPACT_STATS = [
+    {
+      value: "1,200+",
+      label: "Verified Donors",
+      variantClass: "impact-stat-red"
+    },
+    {
+      value: "350+",
+      label: "Requests Fulfilled",
+      variantClass: "impact-stat-crimson"
+    },
+    {
+      value: "15+",
+      label: "Partner Hospitals & Drives",
+      variantClass: "impact-stat-charcoal"
+    }
+  ];
+
+  const FAQ_ITEMS = [
+    {
+      id: "1",
+      question: "Who can donate?",
+      segments: [
+        { text: "Healthy individuals aged " },
+        { text: "18–65 years", bold: true },
+        { text: " weighing at least " },
+        { text: "50 kg", bold: true },
+        { text: ", in good general health with no recent fever or infection, and carrying a " },
+        { text: "valid CNIC", bold: true },
+        { text: " are eligible to donate at accredited Twin Cities blood banks." }
+      ]
+    },
+    {
+      id: "2",
+      question: "Is it safe?",
+      segments: [
+        { text: "Yes. Every donation uses brand-new, " },
+        { text: "sterile single-use needles", bold: true },
+        { text: " and collection bags handled by " },
+        { text: "trained phlebotomists", bold: true },
+        { text: " at accredited Islamabad and Rawalpindi blood banks, following a quick pre-donation " },
+        { text: "hemoglobin and vitals check", bold: true },
+        { text: "." }
+      ]
+    },
+    {
+      id: "3",
+      question: "How often can I donate?",
+      segments: [
+        { text: "Voluntary donors can safely donate whole blood once every " },
+        { text: "90 days (3 months)", bold: true },
+        { text: ", giving your body ample time to replenish red blood cells and iron levels safely." }
+      ]
+    }
+  ];
+
+  function renderImpactStats(container) {
+    if (!container) return;
+    container.innerHTML = "";
+
+    IMPACT_STATS.forEach(function (stat) {
+      const col = document.createElement("div");
+      col.className = "col-sm-4";
+
+      const card = document.createElement("div");
+      card.className = "impact-stat-card " + stat.variantClass;
+
+      const valueEl = document.createElement("span");
+      valueEl.className = "impact-stat-value";
+      valueEl.textContent = stat.value;
+
+      const labelEl = document.createElement("span");
+      labelEl.className = "impact-stat-label";
+      labelEl.textContent = stat.label;
+
+      card.appendChild(valueEl);
+      card.appendChild(labelEl);
+      col.appendChild(card);
+      container.appendChild(col);
+    });
+  }
+
+  function renderFaqItems(accordion) {
+    if (!accordion) return;
+    accordion.innerHTML = "";
+
+    FAQ_ITEMS.forEach(function (faq) {
+      const item = document.createElement("div");
+      item.className = "about-faq-item";
+
+      const heading = document.createElement("h3");
+      heading.className = "about-faq-heading mb-0";
+
+      const trigger = document.createElement("button");
+      trigger.type = "button";
+      trigger.className = "about-faq-trigger";
+      trigger.setAttribute("aria-expanded", "false");
+      trigger.setAttribute("aria-controls", "faq-panel-" + faq.id);
+      trigger.id = "faq-trigger-" + faq.id;
+
+      const questionSpan = document.createElement("span");
+      questionSpan.className = "about-faq-question";
+      questionSpan.textContent = faq.question;
+
+      const iconSpan = document.createElement("span");
+      iconSpan.className = "about-faq-icon";
+      iconSpan.setAttribute("aria-hidden", "true");
+      iconSpan.textContent = "+";
+
+      trigger.appendChild(questionSpan);
+      trigger.appendChild(iconSpan);
+      heading.appendChild(trigger);
+
+      const panel = document.createElement("div");
+      panel.id = "faq-panel-" + faq.id;
+      panel.className = "about-faq-panel";
+      panel.setAttribute("role", "region");
+      panel.setAttribute("aria-labelledby", trigger.id);
+      panel.hidden = true;
+
+      const body = document.createElement("div");
+      body.className = "about-faq-body";
+
+      faq.segments.forEach(function (segment) {
+        if (segment.bold) {
+          const strong = document.createElement("strong");
+          strong.textContent = segment.text;
+          body.appendChild(strong);
+        } else {
+          body.appendChild(document.createTextNode(segment.text));
+        }
+      });
+
+      panel.appendChild(body);
+      item.appendChild(heading);
+      item.appendChild(panel);
+      accordion.appendChild(item);
+    });
+  }
 
   function openPanel(item, trigger, panel, icon) {
     item.classList.add("is-open");
@@ -49,10 +190,8 @@
     panel.addEventListener("transitionend", onCollapseEnd);
   }
 
-  function initAboutFaq() {
-    const accordion = document.getElementById("aboutFaqAccordion");
+  function bindAccordionEvents(accordion) {
     if (!accordion) return;
-
     const items = Array.from(accordion.querySelectorAll(".about-faq-item"));
 
     items.forEach(function (item) {
@@ -84,5 +223,14 @@
     });
   }
 
-  document.addEventListener("DOMContentLoaded", initAboutFaq);
+  function initAboutPage() {
+    const impactGrid = document.getElementById("aboutImpactGrid");
+    const faqAccordion = document.getElementById("aboutFaqAccordion");
+
+    renderImpactStats(impactGrid);
+    renderFaqItems(faqAccordion);
+    bindAccordionEvents(faqAccordion);
+  }
+
+  document.addEventListener("DOMContentLoaded", initAboutPage);
 })();

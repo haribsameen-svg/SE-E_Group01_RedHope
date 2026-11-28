@@ -71,9 +71,6 @@
                 <a class="nav-link" href="../index.html">Home</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="about.html">About Us</a>
-              </li>
-              <li class="nav-item">
                 <a class="nav-link" href="donate.html">Donate</a>
               </li>
               <li class="nav-item">
@@ -104,8 +101,14 @@
       <!-- 1. Page Banner -->
       <section class="page-banner" aria-labelledby="about-banner-heading">
         <div class="container">
+          <nav aria-label="breadcrumb" class="mb-2">
+            <ol class="breadcrumb mb-0">
+              <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+              <li class="breadcrumb-item active" aria-current="page">About Us</li>
+            </ol>
+          </nav>
           <h1 id="about-banner-heading" class="display-6 fw-bold mb-2">About Us</h1>
-          <p class="lead text-light opacity-75 mb-0" style="max-width: 720px">
+          <p class="lead text-light mb-0" style="max-width: 720px">
             Connecting voluntary blood donors with patients and hospitals across Islamabad &amp;
             Rawalpindi
           </p>
@@ -155,127 +158,22 @@
                 </p>
               </section>
 
-              <!-- Our Impact -->
+              <!-- Our Impact (Rendered by js/about.js) -->
               <section class="about-block" aria-labelledby="impact-heading">
                 <h2 id="impact-heading" class="section-heading h3 about-block-title mb-3">
                   Our Impact
                 </h2>
-                <div class="row g-3">
-                  <div class="col-sm-4">
-                    <div class="impact-stat-card impact-stat-red">
-                      <span class="impact-stat-value">1,200+</span>
-                      <span class="impact-stat-label">Donors</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="impact-stat-card impact-stat-crimson">
-                      <span class="impact-stat-value">350+</span>
-                      <span class="impact-stat-label">Requests Fulfilled</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="impact-stat-card impact-stat-charcoal">
-                      <span class="impact-stat-value">15+</span>
-                      <span class="impact-stat-label">Partner Hospitals &amp; Drives</span>
-                    </div>
-                  </div>
-                </div>
+                <div class="row g-3" id="aboutImpactGrid"></div>
               </section>
 
-              <!-- Interactive FAQ -->
+              <!-- Interactive FAQ (Rendered by js/about.js) -->
               <section class="about-block" aria-labelledby="faq-heading">
                 <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-3">
                   <h2 id="faq-heading" class="section-heading h3 about-block-title mb-0">FAQ</h2>
                   <span class="faq-prompt-badge">Click to open</span>
                 </div>
 
-                <div class="about-faq-list" id="aboutFaqAccordion">
-                  <div class="about-faq-item">
-                    <h3 class="about-faq-heading mb-0">
-                      <button
-                        type="button"
-                        class="about-faq-trigger"
-                        aria-expanded="false"
-                        aria-controls="faq-panel-1"
-                        id="faq-trigger-1"
-                      >
-                        <span class="about-faq-question">Who can donate?</span>
-                        <span class="about-faq-icon" aria-hidden="true">+</span>
-                      </button>
-                    </h3>
-                    <div
-                      id="faq-panel-1"
-                      class="about-faq-panel"
-                      role="region"
-                      aria-labelledby="faq-trigger-1"
-                      hidden
-                    >
-                      <div class="about-faq-body">
-                        Healthy individuals aged <strong>18–65 years</strong> weighing at least
-                        <strong>50 kg</strong>, in good general health with no recent fever or
-                        infection, and carrying a <strong>valid CNIC</strong> are eligible to donate
-                        at accredited Twin Cities blood banks.
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="about-faq-item">
-                    <h3 class="about-faq-heading mb-0">
-                      <button
-                        type="button"
-                        class="about-faq-trigger"
-                        aria-expanded="false"
-                        aria-controls="faq-panel-2"
-                        id="faq-trigger-2"
-                      >
-                        <span class="about-faq-question">Is it safe?</span>
-                        <span class="about-faq-icon" aria-hidden="true">+</span>
-                      </button>
-                    </h3>
-                    <div
-                      id="faq-panel-2"
-                      class="about-faq-panel"
-                      role="region"
-                      aria-labelledby="faq-trigger-2"
-                      hidden
-                    >
-                      <div class="about-faq-body">
-                        Yes. Every donation uses brand-new, <strong>sterile single-use needles</strong>
-                        and collection bags handled by <strong>trained phlebotomists</strong> at
-                        accredited Islamabad and Rawalpindi blood banks, following a quick
-                        pre-donation <strong>hemoglobin and vitals check</strong>.
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="about-faq-item">
-                    <h3 class="about-faq-heading mb-0">
-                      <button
-                        type="button"
-                        class="about-faq-trigger"
-                        aria-expanded="false"
-                        aria-controls="faq-panel-3"
-                        id="faq-trigger-3"
-                      >
-                        <span class="about-faq-question">How often can I donate?</span>
-                        <span class="about-faq-icon" aria-hidden="true">+</span>
-                      </button>
-                    </h3>
-                    <div
-                      id="faq-panel-3"
-                      class="about-faq-panel"
-                      role="region"
-                      aria-labelledby="faq-trigger-3"
-                      hidden
-                    >
-                      <div class="about-faq-body">
-                        Voluntary donors can safely donate whole blood once every
-                        <strong>90 days (3 months)</strong>, giving your body ample time to
-                        replenish red blood cells and iron levels safely.
-                      </div>
-                    </div>
-                  </div>
-                </div>
+                <div class="about-faq-list" id="aboutFaqAccordion"></div>
               </section>
             </div>
 
@@ -337,7 +235,6 @@
             <h5 class="mb-3">Quick Links</h5>
             <ul class="list-unstyled d-flex flex-column gap-1 mb-0">
               <li><a href="../index.html">Home</a></li>
-              <li><a href="about.html">About Us</a></li>
               <li><a href="donate.html">Donate</a></li>
               <li><a href="find-donor.html">Find Blood</a></li>
               <li><a href="request-blood.html">Requests</a></li>
