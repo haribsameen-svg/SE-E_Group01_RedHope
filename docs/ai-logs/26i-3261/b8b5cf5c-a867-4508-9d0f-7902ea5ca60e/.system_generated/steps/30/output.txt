@@ -1,0 +1,40 @@
+Created At: 2026-11-27T21:46:46+05:00
+Completed At: 2026-11-27T21:47:54+05:00
+Command exited with code 1.
+
+Command output:
+New-Item : Access to the path 'images' is denied.
+At line:1 char:208
++ ... } catch {}; New-Item -ItemType Directory -Force -Path "C:\Users\hashi ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\hashi\Videos\Homepage\images:String) [New-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Could not find a part of the path 'C:\Users\hashi\Videos\Homepage\images\logo.jpeg'.
+At line:1 char:302
++ ... | Out-Null; Copy-Item "C:\Users\hashi\.gemini\antigravity-cli\brain\b ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Copy-Item], DirectoryNotFoundException
+    + FullyQualifiedErrorId : System.IO.DirectoryNotFoundException,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Could not find a part of the path 'C:\Users\hashi\Videos\Homepage\images\community-drive.jpg'.
+At line:1 char:482
++ ... logo.jpeg"; Copy-Item "C:\Users\hashi\.gemini\antigravity-cli\brain\b ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Copy-Item], DirectoryNotFoundException
+    + FullyQualifiedErrorId : System.IO.DirectoryNotFoundException,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Could not find a part of the path 'C:\Users\hashi\Videos\Homepage\images\blood-bank-care.jpg'.
+At line:1 char:671
++ ... drive.jpg"; Copy-Item "C:\Users\hashi\.gemini\antigravity-cli\brain\b ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Copy-Item], DirectoryNotFoundException
+    + FullyQualifiedErrorId : System.IO.DirectoryNotFoundException,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Get-ChildItem : Cannot find path 'C:\Users\hashi\Videos\Homepage\images' because it does not exist.
+At line:1 char:860
++ ... bank-care.jpg"; Get-ChildItem "C:\Users\hashi\Videos\Homepage\images"
++                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\hashi\Videos\Homepage\images:String) [Get-ChildItem], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
