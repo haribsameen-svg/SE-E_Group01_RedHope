@@ -131,8 +131,9 @@ h6,
   color: var(--rh-text);
   font-weight: 700;
   font-size: 0.94rem;
-  padding: 0.45rem 0.75rem;
+  padding: 0.45rem 0.7rem;
   border-radius: 0.4rem;
+  white-space: nowrap;
   transition: color var(--rh-transition), background-color var(--rh-transition);
 }
 
@@ -346,5 +347,214 @@ h6,
 
   .filter-bar {
     padding: 1.25rem;
+  }
+}
+
+/* ==========================================================================
+   About Us Page (pages/about.html)
+   ========================================================================== */
+.about-block {
+  background-color: var(--rh-surface);
+  border: 1px solid var(--rh-border);
+  border-left: 5px solid var(--rh-red);
+  border-radius: var(--rh-radius);
+  padding: 1.5rem 1.75rem;
+  box-shadow: var(--rh-shadow);
+}
+
+.about-block-title {
+  color: var(--rh-charcoal);
+  letter-spacing: 0.02em;
+}
+
+/* Our Impact Stat Badges */
+.impact-stat-card {
+  border-radius: var(--rh-radius);
+  padding: 1.25rem 1rem;
+  text-align: center;
+  color: #ffffff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.25rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.impact-stat-red {
+  background: linear-gradient(145deg, var(--rh-red) 0%, var(--rh-red-hover) 100%);
+}
+
+.impact-stat-crimson {
+  background: linear-gradient(145deg, var(--rh-red-hover) 0%, var(--rh-crimson-deep) 100%);
+}
+
+.impact-stat-charcoal {
+  background: linear-gradient(145deg, #242629 0%, var(--rh-charcoal) 100%);
+  border: 1px solid rgba(229, 57, 53, 0.45);
+}
+
+.impact-stat-value {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+}
+
+.impact-stat-label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Interactive FAQ Accordion */
+.faq-prompt-badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--rh-red-hover);
+  background-color: rgba(229, 57, 53, 0.1);
+  border: 1px solid rgba(229, 57, 53, 0.28);
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+}
+
+.about-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.about-faq-item {
+  border: 1px solid var(--rh-border);
+  border-radius: 0.6rem;
+  background-color: var(--rh-surface-muted);
+  overflow: hidden;
+  transition: border-color var(--rh-transition), box-shadow var(--rh-transition);
+}
+
+.about-faq-item.is-open {
+  border-color: var(--rh-red);
+  background-color: var(--rh-surface);
+  box-shadow: 0 4px 14px rgba(229, 57, 53, 0.12);
+}
+
+.about-faq-trigger {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  padding: 0.95rem 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  font-family: "Rajdhani", sans-serif;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--rh-charcoal);
+  cursor: pointer;
+  transition: color var(--rh-transition), background-color var(--rh-transition);
+}
+
+.about-faq-trigger:hover,
+.about-faq-trigger:focus-visible {
+  color: var(--rh-red-hover);
+  background-color: rgba(229, 57, 53, 0.06);
+  outline: none;
+}
+
+.about-faq-trigger:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--rh-red);
+}
+
+.about-faq-item.is-open .about-faq-trigger {
+  color: var(--rh-red-hover);
+  border-bottom: 1px solid var(--rh-border);
+}
+
+.about-faq-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--rh-red);
+  color: #ffffff;
+  font-family: "Lato", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: background-color var(--rh-transition);
+}
+
+.about-faq-item.is-open .about-faq-icon {
+  background-color: var(--rh-charcoal);
+}
+
+.about-faq-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.28s ease;
+}
+
+.about-faq-body {
+  padding: 0.95rem 1.15rem 1.1rem;
+  color: var(--rh-text);
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+/* Syringe & Blood Drop Illustration Frame */
+.about-illustration-frame {
+  background-color: var(--rh-surface);
+  border: 2px solid var(--rh-charcoal);
+  border-top: 6px solid var(--rh-red);
+  border-radius: var(--rh-radius);
+  box-shadow: var(--rh-shadow);
+  overflow: hidden;
+  position: sticky;
+  top: 7.5rem;
+}
+
+.about-illustration-canvas {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-illustration-img {
+  max-height: 480px;
+  width: auto;
+  object-fit: contain;
+}
+
+.about-illustration-caption {
+  background-color: var(--rh-surface-muted);
+  border-top: 1px solid var(--rh-border);
+  padding: 1rem 1.35rem;
+  text-align: center;
+}
+
+@media (max-width: 991.98px) {
+  .about-illustration-frame {
+    position: static;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .about-block {
+    padding: 1.25rem;
+  }
+
+  .about-illustration-canvas {
+    padding: 1rem;
   }
 }
