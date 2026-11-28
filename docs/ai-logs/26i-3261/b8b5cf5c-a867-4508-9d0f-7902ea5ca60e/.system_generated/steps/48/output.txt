@@ -1,0 +1,42 @@
+Created At: 2026-11-27T21:50:08+05:00
+Completed At: 2026-11-27T21:50:33+05:00
+Command exited with code 0.
+
+Command output:
+Copy-Item : Access to the path 'C:\Users\hashi\Videos\Homepage\images\logo.jpeg' is denied.
+At line:1 char:208
++ ... } catch {}; Copy-Item "C:\Users\hashi\.gemini\antigravity-cli\brain\b ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\hashi\...95797984281.jpg:FileInfo) [Copy-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : CopyFileInfoItemUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Access to the path 'C:\Users\hashi\Videos\Homepage\images\community-drive.jpg' is denied.
+At line:1 char:388
++ ... logo.jpeg"; Copy-Item "C:\Users\hashi\.gemini\antigravity-cli\brain\b ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\hashi\...95797955346.jpg:FileInfo) [Copy-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : CopyFileInfoItemUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Access to the path 'C:\Users\hashi\Videos\Homepage\images\blood-bank-care.jpg' is denied.
+At line:1 char:577
++ ... drive.jpg"; Copy-Item "C:\Users\hashi\.gemini\antigravity-cli\brain\b ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\hashi\...95797962535.jpg:FileInfo) [Copy-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : CopyFileInfoItemUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Remove-Item : Cannot remove item C:\Users\hashi\Videos\Homepage\images\.keep: Access to the path is denied.
+At line:1 char:766
++ ... -care.jpg"; Remove-Item "C:\Users\hashi\Videos\Homepage\images\.keep" ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\hashi\...ge\images\.keep:FileInfo) [Remove-Item], ArgumentException
+    + FullyQualifiedErrorId : RemoveFileSystemItemArgumentError,Microsoft.PowerShell.Commands.RemoveItemCommand
+
+
+    Directory: C:\Users\hashi\Videos\Homepage\images
+
+
+Mode                 LastWriteTime         Length Name                                                                                                                         
+----                 -------------         ------ ----                                                                                                                         
+-a----        11/27/2026   9:48 PM             11 .keep                                                                                                                        
+
+
