@@ -154,6 +154,3 @@
 
   document.addEventListener("DOMContentLoaded", initEligibilityChecker);
 })();
-```[cite: 27]
-
-Make sure `images/logo.jpeg` is also inside `SE-E_Group01_RedHope/images/`, then commit and push those 4 files (`index.html`, `css/style1.css`, `js/home.js`, and `images/logo.jpeg`) to your roll-number branch[cite: 19, 25, 26, 27].
