@@ -1,0 +1,475 @@
+/* ==========================================================================
+   Red Hope — Contact Us Page Stylesheet (Islamabad & Rawalpindi)
+   Color Palette: #E53935 (Vibrant Red), #B71C1C / #8B0000 (Deep Crimson),
+                  #000000 / #121212 (Black / Charcoal), #FFFFFF / #F7F7F8
+   Typography: Rajdhani (Headings & Brand), Lato (Body & Forms)
+   ========================================================================== */
+
+:root {
+  --rh-red: #e53935;
+  --rh-red-hover: #b71c1c;
+  --rh-crimson-deep: #8b0000;
+  --rh-black: #000000;
+  --rh-charcoal: #121212;
+  --rh-surface: #ffffff;
+  --rh-surface-muted: #f7f7f8;
+  --rh-border: #e2e4e8;
+  --rh-text: #1c1e21;
+  --rh-muted: #5a6069;
+  --rh-radius: 0.75rem;
+  --rh-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --rh-transition: 0.2s ease-in-out;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--rh-text);
+  background-color: var(--rh-surface);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.brand-title {
+  font-family: "Rajdhani", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 2000;
+  background-color: var(--rh-red);
+  color: #ffffff;
+  padding: 0.6rem 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* Primary Vibrant Red Button (.btn-red) & Outline Red Button */
+.btn-red {
+  background-color: var(--rh-red);
+  border: 1px solid var(--rh-red);
+  color: #ffffff;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transition: background-color var(--rh-transition), border-color var(--rh-transition),
+    transform var(--rh-transition);
+}
+
+.btn-red:hover,
+.btn-red:focus {
+  background-color: var(--rh-red-hover);
+  border-color: var(--rh-red-hover);
+  color: #ffffff;
+}
+
+.btn-red:active {
+  transform: translateY(1px);
+}
+
+.btn-outline-red {
+  color: var(--rh-red);
+  border-color: var(--rh-red);
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.btn-outline-red:hover,
+.btn-outline-red:focus {
+  background-color: var(--rh-red);
+  border-color: var(--rh-red);
+  color: #ffffff;
+}
+
+/* Shared Top Strip */
+.top-strip {
+  background-color: #b71c1c;
+  color: #ffffff;
+  font-size: 0.875rem;
+  border-bottom: 1px solid #8b0000;
+}
+
+.top-strip a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.top-strip a:hover,
+.top-strip a:focus {
+  color: #ffebee;
+  text-decoration: underline;
+}
+
+/* Shared Navbar */
+.site-navbar {
+  background-color: var(--rh-surface);
+  border-bottom: 1px solid var(--rh-border);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--rh-red);
+  background-color: #ffffff;
+}
+
+.brand-title {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--rh-black);
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.site-navbar .nav-link {
+  color: var(--rh-text);
+  font-weight: 700;
+  font-size: 0.94rem;
+  padding: 0.45rem 0.7rem;
+  border-radius: 0.4rem;
+  white-space: nowrap;
+  transition: color var(--rh-transition), background-color var(--rh-transition);
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link:focus {
+  color: var(--rh-red);
+  background-color: rgba(229, 57, 53, 0.08);
+}
+
+.site-navbar .nav-link.active {
+  color: #ffffff;
+  background-color: var(--rh-red);
+}
+
+/* Vibrant Red/Crimson Page Banner + Breadcrumb */
+.page-banner {
+  background: linear-gradient(135deg, var(--rh-crimson-deep) 0%, var(--rh-red-hover) 50%, var(--rh-red) 100%);
+  color: #ffffff;
+  padding: 2.5rem 0;
+  border-bottom: 4px solid var(--rh-charcoal);
+}
+
+.page-banner .breadcrumb {
+  margin-bottom: 0;
+}
+
+.page-banner .breadcrumb-item a {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.page-banner .breadcrumb-item a:hover,
+.page-banner .breadcrumb-item a:focus {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.page-banner .breadcrumb-item.active,
+.page-banner .breadcrumb-item + .breadcrumb-item::before {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Sections */
+.section-padded {
+  padding: 3.75rem 0;
+}
+
+.section-heading {
+  font-weight: 700;
+  font-size: clamp(1.6rem, 2.5vw, 2.15rem);
+  color: var(--rh-charcoal);
+}
+
+/* Shared Footer */
+.site-footer {
+  background-color: var(--rh-charcoal);
+  color: #d1d5db;
+  border-top: 4px solid var(--rh-red);
+}
+
+.site-footer h5,
+.site-footer h6 {
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.site-footer a {
+  color: #d1d5db;
+  text-decoration: none;
+  transition: color var(--rh-transition);
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+  color: var(--rh-red);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  margin-top: 2rem;
+  padding-top: 1rem;
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+/* ==========================================================================
+   Contact Us Page Components (pages/contact.html)
+   ========================================================================== */
+.contact-block {
+  background-color: var(--rh-surface);
+  border: 1px solid var(--rh-border);
+  border-left: 5px solid var(--rh-red);
+  border-radius: var(--rh-radius);
+  padding: 1.5rem 1.75rem;
+  box-shadow: var(--rh-shadow);
+}
+
+.contact-block-title {
+  color: var(--rh-charcoal);
+  letter-spacing: 0.02em;
+}
+
+/* Contact Info Cards (Populated by js/contact.js) */
+.contact-info-card {
+  background-color: var(--rh-surface-muted);
+  border: 1px solid var(--rh-border);
+  border-radius: 0.65rem;
+  padding: 1rem;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  transition: border-color var(--rh-transition), transform var(--rh-transition);
+}
+
+.contact-info-card:hover {
+  border-color: var(--rh-red);
+  transform: translateY(-2px);
+}
+
+.contact-info-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: rgba(229, 57, 53, 0.12);
+  color: var(--rh-red-hover);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-info-label {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--rh-charcoal);
+  margin-bottom: 0.15rem;
+}
+
+.contact-info-value,
+.contact-info-link {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--rh-text);
+  word-break: break-word;
+}
+
+.contact-info-link {
+  color: var(--rh-red-hover);
+  text-decoration: none;
+}
+
+.contact-info-link:hover,
+.contact-info-link:focus {
+  color: var(--rh-red);
+  text-decoration: underline;
+}
+
+/* Send a Message Form & Inline Validation States */
+.contact-form .form-label {
+  font-weight: 700;
+  color: var(--rh-charcoal);
+  font-size: 0.92rem;
+}
+
+.contact-form .form-control,
+.contact-form .form-select {
+  border-color: #d4d7dd;
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.85rem;
+  transition: border-color var(--rh-transition), box-shadow var(--rh-transition);
+}
+
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+  border-color: var(--rh-red);
+  box-shadow: 0 0 0 0.2rem rgba(229, 57, 53, 0.2);
+}
+
+.contact-form .form-control.is-invalid,
+.contact-form .form-select.is-invalid {
+  border-color: var(--rh-red);
+  border-width: 2px;
+  background-color: #fff8f8;
+}
+
+.contact-form .form-control.is-invalid:focus,
+.contact-form .form-select.is-invalid:focus {
+  border-color: var(--rh-red-hover);
+  box-shadow: 0 0 0 0.2rem rgba(229, 57, 53, 0.25);
+}
+
+.contact-error-msg {
+  color: #c62828;
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-top: 0.35rem;
+}
+
+/* Saved Inquiries History */
+.inquiry-count-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 26px;
+  padding: 0 0.55rem;
+  border-radius: 999px;
+  background-color: rgba(229, 57, 53, 0.12);
+  color: var(--rh-red-hover);
+  font-family: "Rajdhani", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.inquiry-history-empty {
+  background-color: var(--rh-surface-muted);
+  border: 1px dashed var(--rh-border);
+  border-radius: 0.6rem;
+  padding: 1rem 1.25rem;
+  color: var(--rh-muted);
+  font-size: 0.92rem;
+}
+
+.inquiry-history-card {
+  background-color: var(--rh-surface-muted);
+  border: 1px solid var(--rh-border);
+  border-left: 4px solid var(--rh-charcoal);
+  border-radius: 0.6rem;
+  padding: 0.95rem 1.1rem;
+}
+
+.inquiry-blood-pill {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background-color: var(--rh-red);
+  color: #ffffff;
+  font-family: "Rajdhani", sans-serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+/* Right Column Illustration Frame */
+.contact-illustration-frame {
+  background-color: var(--rh-surface);
+  border: 2px solid var(--rh-charcoal);
+  border-top: 6px solid var(--rh-red);
+  border-radius: var(--rh-radius);
+  box-shadow: var(--rh-shadow);
+  overflow: hidden;
+  position: sticky;
+  top: 7.5rem;
+}
+
+.contact-illustration-canvas {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-illustration-img {
+  max-height: 480px;
+  width: auto;
+  object-fit: contain;
+}
+
+.contact-illustration-caption {
+  background-color: var(--rh-surface-muted);
+  border-top: 1px solid var(--rh-border);
+  padding: 1rem 1.35rem;
+  text-align: center;
+}
+
+/* Success Modal Styling */
+.contact-modal-content {
+  border: 0;
+  border-top: 6px solid var(--rh-red);
+  border-radius: var(--rh-radius);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
+}
+
+.contact-modal-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: rgba(229, 57, 53, 0.12);
+  border: 2px solid var(--rh-red);
+  color: var(--rh-red-hover);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+  .contact-illustration-frame {
+    position: static;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .section-padded {
+    padding: 2.75rem 0;
+  }
+
+  .contact-block {
+    padding: 1.25rem;
+  }
+
+  .contact-illustration-canvas {
+    padding: 1rem;
+  }
+}
