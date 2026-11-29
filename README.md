@@ -20,7 +20,7 @@ Red Hope helps people find compatible blood donors, blood banks and hospitals, p
 - HTML5, CSS3 and vanilla JavaScript
 - Bootstrap 5 (the only framework used)
 - Built with AI assistance using **Antigravity CLI**; each member's session logs are in `docs/ai-logs/<roll-number>/`
-- **AI image disclosure:** images on this website were generated using **Gemini** (full list in the report)
+- **AI image disclosure:** some images on this website were generated using **Gemini**. A few photos on the Success Stories, Events and Volunteer pages are not AI-generated (full list in Section 9 of the report)
 
 ---
 
@@ -41,33 +41,32 @@ Red Hope helps people find compatible blood donors, blood banks and hospitals, p
 | Contact form with name, email, phone, blood group and message validation | Forms & Input | Contact Us | Hashir Rehan |
 | Submitted inquiries saved in localStorage and shown as "Saved inquiries" | State & Memory | Contact Us | Hashir Rehan |
 | FAQ accordion (Who can donate? Is it safe? How often can I donate?) | Interaction | About Us | Hashir Rehan |
-| [CONFIRM: e.g. "Our Impact" numbers or FAQ generated from a JavaScript array] | Data & Display | [page] | Hashir Rehan |
-| [CONFIRM: responsive / accessibility feature] | Responsive & Accessible | [page] | Hashir Rehan |
+| Saved inquiries list rendered with JavaScript from stored data | Data & Display | Contact Us | Hashir Rehan |
+| Responsive Bootstrap layout with a mobile ☰ menu, labelled form fields and visible focus states | Responsive & Accessible | Home, About Us, Contact Us | Hashir Rehan |
 | Requests built from a JavaScript data array, shown as cards with colour-coded urgency badges (Urgent / Moderate / Normal) | Data & Display | Active Blood Requests | Muhammad Huzaifa |
 | Blood request form with live validation of age, units and phone number, and past dates blocked | Forms & Input | Request Blood | Muhammad Huzaifa |
 | Submitted requests saved in localStorage with a unique tracking ID (REQ-XXXXXX) | State & Memory | Request Blood | Muhammad Huzaifa |
 | "Ready to Donate" coordination modal with one-click call and copy-phone buttons | Interaction | Blood Request Details | Muhammad Huzaifa |
 | Live search and filtering of requests by blood group, city, patient or hospital name | Logic & Calculation | Active Blood Requests | Muhammad Huzaifa |
 | Details page loads the right request from the URL (?id=REQ-XXXXXX) | Data & Display | Blood Request Details | Muhammad Huzaifa |
-| [CONFIRM: responsive / accessibility feature] | Responsive & Accessible | [page] | Muhammad Huzaifa |
+| Request cards and forms that stack on mobile, mobile ☰ menu and labelled form fields | Responsive & Accessible | Request Blood, Active Blood Requests, Blood Request Details | Muhammad Huzaifa |
 | Success stories generated from JavaScript data, filtered by story type and blood group with keyword search | Data & Display | Success Stories | Zainab Rana |
 | Volunteer registration form validating name, email, Pakistani mobile number, age 18–65, city, role, availability and consent | Forms & Input | Worker Volunteer Registration | Zainab Rana |
 | Campaigns and submitted stories saved in localStorage so they stay after a reload | State & Memory | Camps & Events, Success Stories | Zainab Rana |
 | Interactive volunteer role cards, plus story submission and full-story modals | Interaction | Volunteer Registration, Success Stories | Zainab Rana |
 | Donation camp directory with city/status filters and a slot-booking modal | Logic & Calculation | Camps & Events | Zainab Rana |
-| [CONFIRM: responsive / accessibility feature] | Responsive & Accessible | [page] | Zainab Rana |
-| [CONFIRM: e.g. myth/fact cards generated from a JavaScript array with category filter] | Data & Display | Myths and Facts | Zainab Adeel |
-| [CONFIRM: e.g. eligibility check form] | Forms & Input | Why Donate Blood? | Zainab Adeel |
-| [CONFIRM: what is saved in localStorage] | State & Memory | [page] | Zainab Adeel |
-| [CONFIRM: e.g. "Test Your Knowledge" myth-or-fact quiz with progress bar] | Interaction | Myths and Facts | Zainab Adeel |
-| [CONFIRM: e.g. blood group compatibility checker and quiz scoring] | Logic & Calculation | Blood Groups Information | Zainab Adeel |
-| [CONFIRM: responsive / accessibility feature] | Responsive & Accessible | [page] | Zainab Adeel |
+| Camp, story and role cards that stack on mobile, mobile ☰ menu and labelled form fields | Responsive & Accessible | Camps & Events, Success Stories, Volunteer Registration | Zainab Rana |
+| Myth and fact cards generated from JavaScript with a "Showing X of 10 facts" counter and category filters | Data & Display | Myths and Facts | Zainab Adeel |
+| Quick eligibility check form (age, weight) with input validation | Forms & Input | Why Donate Blood? | Zainab Adeel |
+| "Test Your Knowledge" myth-or-fact quiz with a progress bar and live score | Interaction | Myths and Facts | Zainab Adeel |
+| Blood group compatibility checker showing who you can donate to and receive from | Logic & Calculation | Blood Groups Information | Zainab Adeel |
+| Responsive layouts with mobile ☰ menu, visible focus outlines and count-up stats that reveal on scroll | Responsive & Accessible | Why Donate Blood?, Blood Groups, Myths and Facts | Zainab Adeel |
 | Donor registration form with personal details, blood group, contact and city, validation and a confirmation message | Forms & Input | Donor Registration | Muhammad Faizan |
-| [CONFIRM: e.g. donation history generated from a JavaScript array] | Data & Display | Donor Profile | Muhammad Faizan |
-| [CONFIRM: e.g. registered donor saved in localStorage and shown on the profile] | State & Memory | Donor Registration, Donor Profile | Muhammad Faizan |
-| [CONFIRM: e.g. availability toggle or contact donor option] | Interaction | Donor Profile | Muhammad Faizan |
-| [CONFIRM: e.g. eligibility result calculated from the user's answers] | Logic & Calculation | Donor Eligibility | Muhammad Faizan |
-| [CONFIRM: responsive / accessibility feature] | Responsive & Accessible | [page] | Muhammad Faizan |
+| Donor profile showing blood group, contact details, donation history and availability status | Data & Display | Donor Profile | Muhammad Faizan |
+| Registered donor details saved and shown on the Donor Profile page | State & Memory | Donor Registration, Donor Profile | Muhammad Faizan |
+| Registration confirmation pop-up and contact donor option | Interaction | Donor Registration, Donor Profile | Muhammad Faizan |
+| Eligibility criteria with temporary and permanent donation restrictions | Logic & Calculation | Donor Eligibility | Muhammad Faizan |
+| Responsive registration form and profile layout with mobile ☰ menu and labelled form fields | Responsive & Accessible | Donor Registration, Donor Profile, Donor Eligibility | Muhammad Faizan |
 
 Categories: Data & Display · Forms & Input · State & Memory · Interaction · Logic & Calculation · Responsive & Accessible.
 
@@ -77,12 +76,12 @@ Categories: Data & Display · Forms & Input · State & Memory · Interaction · 
 
 | Name | Roll Number | Pages Built | Features Built |
 | --- | --- | --- | --- |
-| Muhammad Harib Sameen | 26I-3256 | Find a Donor, Blood Banks Directory, Hospital Directory | Donor search and filters, contact modal with validation, open-now logic, stock legend, saved hospitals (localStorage), sorting. Also set up the repository and GitHub Pages, and built the shared header, footer and css/style.css |
+| Muhammad Harib Sameen | 26I-3256 | Find a Donor, Blood Banks Directory, Hospital Directory | Donor search and filters, contact modal with validation, open-now logic, stock legend, saved hospitals (localStorage), sorting. Also built the Donate landing page linking the donor pages, set up the repository and GitHub Pages, built the shared header, footer and css/style.css, and unified the navbar and footer across all 19 pages |
 | Hashir Rehan | 26I-3261 | Home, About Us, Contact Us | Eligibility checker, FAQ accordion, impact section, contact form with validation and saved inquiries |
 | Muhammad Huzaifa | 26I-3229 | Request Blood, Active Blood Requests, Blood Request Details | Request form with validation, localStorage requests with tracking IDs, urgency cards, live search and filters, details page by URL ID, donor coordination modal |
 | Zainab Rana | 26I-3220 | Camps & Events, Success Stories, Worker Volunteer Registration | Camp directory with filters and slot booking, volunteer role cards and validated registration form, filterable success stories with submission and detail modals |
-| Zainab Adeel | 26I-3233 | Why Donate Blood?, Blood Groups Information, Myths and Facts | [CONFIRM: features] |
-| Muhammad Faizan | 26I-3236 | Donor Registration, Donor Profile, Donor Eligibility | Donor registration form with validation and confirmation, donor profile with blood group, contact details, donation history and availability, eligibility criteria and restrictions |
+| Zainab Adeel | 26I-3233 | Why Donate Blood?, Blood Groups Information, Myths and Facts | Eligibility check, blood group compatibility checker, filterable myth/fact cards, "Test Your Knowledge" quiz with score |
+| Muhammad Faizan | 26I-3236 | Donor Registration, Donor Profile, Donor Eligibility | Donor registration form with validation and confirmation pop-up, donor profile with saved details, donation history and availability, eligibility criteria and restrictions |
 
 ---
 
