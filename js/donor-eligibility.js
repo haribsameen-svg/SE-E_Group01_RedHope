@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const questionNames = ["qAge", "qWeight", "qHealth", "qInterval", "qRecent"];
 
-  checkBtn.addEventListener("click", function () {
+  function evaluateEligibility() {
     const answers = questionNames.map(function (name) {
       const checked = form.querySelector(`input[name="${name}"]:checked`);
       return checked ? checked.value : null;
@@ -43,6 +43,12 @@ document.addEventListener("DOMContentLoaded", function () {
         '<i class="bi bi-x-circle-fill me-2"></i><strong>You may not be eligible right now.</strong> If you are unsure, always confirm with a doctor or call <strong>051-1234567</strong>.';
       proceedBtn.classList.add("d-none");
     }
+  }
+
+  checkBtn.addEventListener("click", evaluateEligibility);
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    evaluateEligibility();
   });
 
   modalEl.addEventListener("hidden.bs.modal", function () {
