@@ -30,14 +30,30 @@ document.addEventListener("DOMContentLoaded", function () {
   bindRoleCards();
   bindVolunteerForm();
 });
+function dedupeVolunteers(list) {
+  const seenNames = new Set();
+  return list.filter(function (vol) {
+    if (!vol || typeof vol.name !== "string") return false;
+    const key = vol.name.trim().toLowerCase();
+    if (!key || seenNames.has(key)) return false;
+    seenNames.add(key);
+    return true;
+  });
+}
 function loadVolunteers() {
   try {
     const saved = localStorage.getItem("redHopeVolunteers");
     if (saved) {
       const parsed = JSON.parse(saved);
       if (Array.isArray(parsed) && parsed.length > 0) {
-        return parsed;
-            }
+        const deduped = dedupeVolunteers(parsed);
+        if (deduped.length > 0) {
+          if (deduped.length !== parsed.length) {
+            localStorage.setItem("redHopeVolunteers", JSON.stringify(deduped));
+          }
+          return deduped;
+        }
+      }
     }
   } catch (err) {
     // Fallback to initial roster
@@ -156,7 +172,7 @@ function bindVolunteerForm() {
       role: role,
       availability: availability
     };
-    volunteers.unshift(newVolunteer);
+    volunteers = dedupeVolunteers([newVolunteer, ...volunteers]);
     saveVolunteers();
     renderVolunteerRoster();
     confirmationMessage.textContent = "";
