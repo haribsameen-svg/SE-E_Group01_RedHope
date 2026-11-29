@@ -18,45 +18,10 @@
 
   <!-- Shared Red Hope Styles -->
   <link rel="stylesheet" href="../css/style.css">
-
-  <style>
-    /* Donor section sub-nav */
-    .donor-subnav {
-      background: #fff8f8;
-      border-bottom: 1px solid #FFCDD2;
-    }
-    .donor-subnav .btn {
-      font-family: 'Rajdhani', sans-serif;
-      font-weight: 700;
-      font-size: 0.95rem;
-    }
-    /* Landing page action cards */
-    .donate-action-card {
-      border: 2px solid #FFCDD2;
-      border-radius: 1rem;
-      background: #fff;
-      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
-    }
-    .donate-action-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 8px 32px rgba(183, 28, 28, 0.13);
-      border-color: var(--rh-red);
-    }
-    .donate-action-icon {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2rem;
-      margin: 0 auto 1.25rem;
-    }
-  </style>
 </head>
 <body>
 
-  <!-- Shared Header -->
+  <!-- Shared Header: top helpline strip + main navigation -->
   <header>
     <div class="top-strip py-2">
       <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
@@ -67,16 +32,19 @@
 
     <nav class="navbar navbar-expand-lg site-navbar py-2" aria-label="Main navigation">
       <div class="container">
+        <!-- Brand logo and site name -->
         <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
           <img src="../images/logo.jpeg" alt="Red Hope logo showing a blood drop and heart" class="navbar-logo">
           <span class="brand-title">Red Hope</span>
         </a>
 
+        <!-- Mobile hamburger toggle button -->
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
                 aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
 
+        <!-- Navigation links -->
         <div class="collapse navbar-collapse justify-content-end" id="mainNav">
           <ul class="navbar-nav align-items-lg-center gap-lg-1">
             <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
@@ -93,27 +61,11 @@
     </nav>
   </header>
 
-  <!-- ── Donor Section Sub-nav ── -->
-  <div class="donor-subnav py-2">
-    <div class="container d-flex flex-wrap gap-2 align-items-center">
-      <span class="text-muted small fw-bold me-2">Donor Section:</span>
-      <a href="donor-registration.html" class="btn btn-sm btn-outline-danger">
-        <i class="bi bi-person-plus-fill me-1"></i>Register as Donor
-      </a>
-      <a href="donor-profile.html" class="btn btn-sm btn-outline-danger">
-        <i class="bi bi-person-badge-fill me-1"></i>My Donor Profile
-      </a>
-      <a href="donor-eligibility.html" class="btn btn-sm btn-outline-danger">
-        <i class="bi bi-clipboard2-pulse-fill me-1"></i>Check Eligibility
-      </a>
-    </div>
-  </div>
-
-  <main>
-    <!-- Page Banner -->
+  <main class="flex-grow-1">
+    <!-- Page Banner (matches find-donor.html) -->
     <section class="page-banner">
       <div class="container">
-        <h1 class="display-5 mb-2">Donate Blood</h1>
+        <h1 class="display-5 mb-2">Donate</h1>
         <nav aria-label="breadcrumb">
           <ol class="breadcrumb">
             <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
@@ -123,87 +75,60 @@
       </div>
     </section>
 
-    <!-- Landing Cards -->
-    <section class="py-5">
+    <!-- Landing Page: 3 Action Cards -->
+    <section class="py-4 py-md-5">
       <div class="container">
-
-        <div class="text-center mb-5">
-          <h2 class="fw-bold" style="font-family:'Rajdhani',sans-serif; font-size:2rem; color:var(--rh-red);">
-            One Drop. Three Lives.
-          </h2>
-          <p class="text-muted lead mb-0">
-            Choose what you need below — register to donate, view your profile, or check if you are eligible.
-          </p>
-        </div>
-
         <div class="row g-4 justify-content-center">
 
           <!-- Card 1: Register as Donor -->
-          <div class="col-12 col-sm-10 col-md-4">
-            <div class="donate-action-card p-4 d-flex flex-column align-items-center text-center h-100">
-              <div class="donate-action-icon bg-danger-subtle text-danger">
-                <i class="bi bi-person-plus-fill"></i>
+          <div class="col-12 col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100 text-center bg-white">
+              <div class="rounded-circle bg-danger-subtle text-danger d-flex align-items-center justify-content-center mx-auto mb-3" style="width:80px;height:80px;">
+                <i class="bi bi-person-plus-fill fs-1"></i>
               </div>
-              <h3 class="h4 fw-bold mb-2" style="font-family:'Rajdhani',sans-serif; color:var(--rh-red);">
-                Register as Donor
-              </h3>
+              <h2 class="h4 fw-bold text-dark mb-2">Register as Donor</h2>
               <p class="text-muted mb-4">
-                Sign up as a voluntary blood donor. Fill in a short form — it takes less than 2 minutes.
+                Join our community of life-savers. Fill out a quick form and become a registered blood donor today.
               </p>
-              <a href="donor-registration.html" class="btn btn-red px-4 py-2 mt-auto w-100">
-                Register Now →
+              <a href="donor-registration.html" class="btn btn-red btn-lg mt-auto">
+                Register &rarr;
               </a>
             </div>
           </div>
 
           <!-- Card 2: My Donor Profile -->
-          <div class="col-12 col-sm-10 col-md-4">
-            <div class="donate-action-card p-4 d-flex flex-column align-items-center text-center h-100">
-              <div class="donate-action-icon bg-danger-subtle text-danger">
-                <i class="bi bi-person-badge-fill"></i>
+          <div class="col-12 col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100 text-center bg-white">
+              <div class="rounded-circle bg-danger-subtle text-danger d-flex align-items-center justify-content-center mx-auto mb-3" style="width:80px;height:80px;">
+                <i class="bi bi-person-badge-fill fs-1"></i>
               </div>
-              <h3 class="h4 fw-bold mb-2" style="font-family:'Rajdhani',sans-serif; color:var(--rh-red);">
-                My Donor Profile
-              </h3>
+              <h2 class="h4 fw-bold text-dark mb-2">My Donor Profile</h2>
               <p class="text-muted mb-4">
-                View your registered donor profile, check your donation history and manage your availability.
+                View your registration details, donation history, and availability status at a glance.
               </p>
-              <a href="donor-profile.html" class="btn btn-red px-4 py-2 mt-auto w-100">
-                View Profile →
+              <a href="donor-profile.html" class="btn btn-outline-red btn-lg mt-auto">
+                View Profile &rarr;
               </a>
             </div>
           </div>
 
           <!-- Card 3: Check Eligibility -->
-          <div class="col-12 col-sm-10 col-md-4">
-            <div class="donate-action-card p-4 d-flex flex-column align-items-center text-center h-100">
-              <div class="donate-action-icon bg-danger-subtle text-danger">
-                <i class="bi bi-clipboard2-pulse-fill"></i>
+          <div class="col-12 col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100 text-center bg-white">
+              <div class="rounded-circle bg-danger-subtle text-danger d-flex align-items-center justify-content-center mx-auto mb-3" style="width:80px;height:80px;">
+                <i class="bi bi-clipboard2-pulse-fill fs-1"></i>
               </div>
-              <h3 class="h4 fw-bold mb-2" style="font-family:'Rajdhani',sans-serif; color:var(--rh-red);">
-                Check Eligibility
-              </h3>
+              <h2 class="h4 fw-bold text-dark mb-2">Check Eligibility</h2>
               <p class="text-muted mb-4">
-                Not sure if you can donate? Take a quick 5-question eligibility check to find out instantly.
+                Not sure if you can donate? Take a quick 5-question eligibility test to find out.
               </p>
-              <a href="donor-eligibility.html" class="btn btn-red px-4 py-2 mt-auto w-100">
-                Check Now →
+              <a href="donor-eligibility.html" class="btn btn-outline-red btn-lg mt-auto">
+                Check Now &rarr;
               </a>
             </div>
           </div>
 
         </div>
-
-        <!-- Info strip -->
-        <div class="mt-5 p-4 rounded-3 text-center" style="background:#FFEBEE; border:1px solid #FFCDD2;">
-          <p class="mb-1 fw-bold" style="color:#B71C1C; font-family:'Rajdhani',sans-serif; font-size:1.1rem;">
-            <i class="bi bi-info-circle-fill me-1"></i>Did you know?
-          </p>
-          <p class="mb-0 text-muted">
-            A single blood donation can save up to <strong>3 lives</strong>. Blood cannot be manufactured — it can only come from generous donors like you.
-          </p>
-        </div>
-
       </div>
     </section>
   </main>
@@ -253,5 +178,6 @@
 
   <!-- Bootstrap 5 JS Bundle -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
