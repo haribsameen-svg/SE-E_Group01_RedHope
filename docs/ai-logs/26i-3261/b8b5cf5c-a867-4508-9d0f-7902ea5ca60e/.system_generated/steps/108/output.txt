@@ -1,0 +1,25 @@
+Created At: 2026-11-27T22:27:08+05:00
+Completed At: 2026-11-27T22:27:15+05:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                 
+--------                                                 
+C:\Users\hashi\Videos\Homepage\index.html                
+C:\Users\hashi\Videos\Homepage\css\style.css             
+C:\Users\hashi\Videos\Homepage\images\blood-bank-care.jpg
+C:\Users\hashi\Videos\Homepage\images\community-drive.jpg
+C:\Users\hashi\Videos\Homepage\images\logo.jpeg          
+C:\Users\hashi\Videos\Homepage\js\find-donor.js          
+C:\Users\hashi\Videos\Homepage\js\home.js                
+C:\Users\hashi\Videos\Homepage\js\pages.js               
+C:\Users\hashi\Videos\Homepage\pages\camps.html          
+C:\Users\hashi\Videos\Homepage\pages\donate.html         
+C:\Users\hashi\Videos\Homepage\pages\find-donor.html     
+C:\Users\hashi\Videos\Homepage\pages\learn.html          
+C:\Users\hashi\Videos\Homepage\pages\requests.html       
+C:\Users\hashi\Videos\Homepage\pages\stories.html        
+C:\Users\hashi\Videos\Homepage\pages\volunteer.html      
+
+
