@@ -97,7 +97,8 @@ img {
   display: block;
 }
 
-a {
+/* Scoped to main so shared header/footer links are unaffected */
+main a {
   color: inherit;
   text-decoration: none;
 }
@@ -107,20 +108,28 @@ input {
   font: inherit;
 }
 
-ul,
-ol {
+/* Scoped to main so shared header/footer lists keep Bootstrap styles */
+main ul,
+main ol {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+/* Scoped to main so shared header/footer headings keep Rajdhani */
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6 {
   font-family: var(--font-sans);
+}
+
+/* Page banner heading keeps Rajdhani to match the shared style */
+.page-banner h1 {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
 }
 
 h1,
@@ -169,7 +178,9 @@ select:focus-visible {
   left: 0;
 }
 
-.container {
+/* Scoped container – only inside <main>, so the shared header/footer
+   keeps Bootstrap's default .container width. */
+main .container {
   width: 100%;
   max-width: var(--container-max);
   margin-inline: auto;
