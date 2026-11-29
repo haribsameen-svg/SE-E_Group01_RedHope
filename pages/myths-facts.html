@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Separate common blood donation myths from medical facts with Red Hope. Explore verified safety facts, filter by topic, and test your knowledge.">
+  <title>Myths and Facts About Blood Donation | Red Hope</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="../images/logo.jpeg">
+
+  <!-- Google Font matching site typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Shared Base Stylesheet (untouched) + Page-Specific Stylesheet -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/myths-facts.css">
+</head>
+<body>
+  <!-- Top Dark-Red Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <a class="top-bar-item" href="tel:0511234567">
+        <svg class="top-bar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span>Helpline: 051-1234567</span>
+      </a>
+      <a class="top-bar-item" href="mailto:help@redhope.pk">
+        <svg class="top-bar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="2"/>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+        </svg>
+        <span>Email: help@redhope.pk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sticky White Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="logo-badge">
+          <img
+            src="../images/logo.jpeg"
+            alt="Red Hope logo"
+            width="44"
+            height="44"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+          >
+          <span class="logo-fallback" aria-hidden="true">🩸</span>
+        </span>
+        <span>Red <span class="brand-accent">Hope</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+        aria-label="Toggle navigation menu"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+      <nav class="nav-menu" id="primaryNav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="../index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About Us</a></li>
+          <li><a class="nav-link" href="donate.html">Donate</a></li>
+          <li><a class="nav-link" href="find-blood.html">Find Blood</a></li>
+          <li><a class="nav-link" href="requests.html">Requests</a></li>
+          <li><a class="nav-link" href="camps-events.html">Camps &amp; Events</a></li>
+          <li><a class="nav-link" href="volunteer.html">Volunteer</a></li>
+          <li><a class="nav-link active" href="learn.html" aria-current="page">Learn</a></li>
+          <li><a class="nav-link" href="stories.html">Stories</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="learn.html">Learn</a>
+            <span aria-hidden="true">/</span>
+            <span>Myths and Facts</span>
+          </nav>
+          <h1 class="hero-title">MYTHS AND FACTS ABOUT BLOOD DONATION</h1>
+          <p class="hero-tagline">
+            Separating common misconceptions from medical truth to save lives in Islamabad &amp; Rawalpindi.
+          </p>
+        </div>
+
+        <aside class="hero-glass-card" aria-label="Key blood donation impact summary">
+          <span class="hero-glass-label">Verified Medical Truth</span>
+          <p class="hero-glass-text">1 Donation = Up to 3 Lives Saved | 90-Day Safe Recovery Interval</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Category Filter Bar & 3. Myth vs. Fact Cards Grid -->
+    <section class="section" aria-labelledby="myths-grid-heading">
+      <div class="container">
+        <div class="section-header myths-section-header">
+          <div>
+            <span class="section-eyebrow">Evidence-Based Awareness</span>
+            <h2 class="section-title" id="myths-grid-heading">Common Myths vs. Medical Facts</h2>
+            <p class="section-subtitle">
+              Browse verified answers to everyday questions across the Twin Cities. Filter by category or expand any card for a practical medical tip.
+            </p>
+          </div>
+          <p class="myths-count" id="mythsCount" aria-live="polite"></p>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="filter-bar" role="group" aria-label="Filter myths and facts by category">
+          <button type="button" class="filter-pill is-active" data-category="All" aria-pressed="true">All</button>
+          <button type="button" class="filter-pill" data-category="Health &amp; Safety" aria-pressed="false">Health &amp; Safety</button>
+          <button type="button" class="filter-pill" data-category="Eligibility" aria-pressed="false">Eligibility</button>
+          <button type="button" class="filter-pill" data-category="Process &amp; Pain" aria-pressed="false">Process &amp; Pain</button>
+        </div>
+
+        <!-- Populated dynamically via js/myths-facts.js -->
+        <div class="myths-grid" id="mythsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive "Test Your Knowledge" Mini-Quiz -->
+    <section class="section section-alt" id="knowledge-quiz" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Interactive Check</span>
+          <h2 class="section-title" id="quiz-heading">Test Your Knowledge</h2>
+          <p class="section-subtitle">
+            Think you can spot a misconception? Answer 5 quick Myth or Fact statements and get instant medical explanations.
+          </p>
+        </div>
+
+        <div class="card quiz-card reveal-card" id="quizCard">
+          <!-- Active Question View -->
+          <div id="quizBody">
+            <div class="quiz-top-row">
+              <span class="quiz-progress-text" id="quizProgressText">Question 1 of 5</span>
+              <span class="quiz-score-pill" id="quizScorePill">Score: 0</span>
+            </div>
+
+            <div class="quiz-progress-track" aria-hidden="true">
+              <div class="quiz-progress-fill" id="quizProgressFill"></div>
+            </div>
+
+            <p class="quiz-statement" id="quizQuestionText"></p>
+
+            <div class="quiz-choices" role="group" aria-label="Select Myth or Fact">
+              <button type="button" class="quiz-choice-btn quiz-choice-myth" id="btnChooseMyth" data-answer="Myth">
+                <span class="choice-badge choice-badge-myth" aria-hidden="true">✕</span>
+                <span>Myth</span>
+              </button>
+              <button type="button" class="quiz-choice-btn quiz-choice-fact" id="btnChooseFact" data-answer="Fact">
+                <span class="choice-badge choice-badge-fact" aria-hidden="true">✓</span>
+                <span>Fact</span>
+              </button>
+            </div>
+
+            <div class="quiz-feedback" id="quizFeedback" aria-live="polite" hidden>
+              <p class="quiz-feedback-status" id="quizFeedbackStatus"></p>
+              <p class="quiz-feedback-explanation" id="quizFeedbackExplanation"></p>
+              <div class="quiz-next-wrap">
+                <button type="button" class="btn btn-primary" id="quizNextBtn">Next Question</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Final Score Summary View -->
+          <div class="quiz-summary" id="quizSummary" aria-live="polite" hidden>
+            <div class="quiz-summary-badge" id="quizSummaryBadge" aria-hidden="true">🩸</div>
+            <h3 class="quiz-summary-title" id="quizSummaryTitle">Quiz Complete!</h3>
+            <p class="quiz-summary-score" id="quizSummaryScore"></p>
+            <p class="quiz-summary-message" id="quizSummaryMessage"></p>
+            <button type="button" class="btn btn-primary" id="quizRetakeBtn">Retake Quiz</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Call-to-Action (CTA) Band -->
+    <section class="cta-band" aria-label="Call to action">
+      <div class="container cta-band-inner">
+        <h2 class="cta-band-title">Ready to turn facts into action? Become a voluntary donor today.</h2>
+        <div class="cta-band-actions">
+          <a class="btn btn-light" href="donate.html">Become a Donor</a>
+          <a class="btn btn-outline-light" href="blood-groups.html">Explore Blood Groups</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand footer-brand" href="../index.html">
+            <span class="logo-badge">
+              <img
+                src="../images/logo.jpeg"
+                alt="Red Hope logo"
+                width="44"
+                height="44"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+              >
+              <span class="logo-fallback" aria-hidden="true">🩸</span>
+            </span>
+            <span>Red Hope</span>
+          </a>
+          <p class="footer-about">
+            Connecting voluntary blood donors, patients, and hospitals across Islamabad &amp; Rawalpindi with verified awareness and timely support.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links footer-links-two-col">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="find-blood.html">Find Blood</a></li>
+            <li><a href="requests.html">Requests</a></li>
+            <li><a href="camps-events.html">Camps &amp; Events</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="stories.html">Stories</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact &amp; Helpline</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <a href="tel:0511234567">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>051-1234567</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:help@redhope.pk">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                <span>help@redhope.pk</span>
+              </a>
+            </li>
+            <li class="footer-location">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Islamabad &amp; Rawalpindi, Pakistan</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Red Hope</span>
+        <span>Images on this website were generated using Gemini</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Page Script -->
+  <script src="../js/myths-facts.js"></script>
+</body>
+</html>

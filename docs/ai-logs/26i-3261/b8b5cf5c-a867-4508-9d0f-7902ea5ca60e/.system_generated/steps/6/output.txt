@@ -1,0 +1,21 @@
+Command exited with code 1.
+
+Command output:
+
+
+    Directory: C:\Users\hashi\Videos\Homepage
+
+
+Mode                 LastWriteTime         Length Name                                                                                                                         
+----                 -------------         ------ ----                                                                                                                         
+-a----        11/27/2026   9:41 PM              0 index.html                                                                                                                   
+git : The term 'git' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify 
+that the path is correct and try again.
+At line:1 char:230
++ ... oding = $OutputEncoding } catch {}; Get-ChildItem -Force; git status  ...
++                                                               ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+
